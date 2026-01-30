@@ -1,0 +1,114 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Página Semântica Expandida</title>
+    <style>
+        body {
+            font-family: Arial, sans-serif;
+        }
+
+        header {
+            background-color: lightgray;
+            padding: 15px;
+            text-align: center;
+        }
+
+        nav {
+            background-color: #ddd;
+            padding: 10px;
+        }
+
+        nav ul {
+            list-style: none;
+            padding: 0;
+        }
+
+        nav ul li {
+            display: inline;
+            margin-right: 10px;
+        }
+
+        nav ul li a {
+            text-decoration: none;
+            color: black;
+        }
+
+        main {
+            margin-top: 20px;
+            padding: 10px;
+        }
+
+        footer {
+            background-color: lightgray;
+            text-align: center;
+            padding: 10px;
+            margin-top: 20px;
+        }
+    </style>
+</head>
+<body>
+
+    <header>
+        <h1>Minha Página Web Básica</h1>
+        <h2>Estrutura, organização e multimídia</h2>
+        <p>Esta página foi desenvolvida como atividade prática para aplicar os conceitos
+            de HTML semântico, navegação e elementos multimídia.</p>
+    </header>
+
+    <nav>
+        <ul>
+            <li><a href="#artigo">Artigo</a></li>
+            <li><a href="#lista">Lista</a></li>
+            <li><a href="#midia">Mídia</a></li>
+            <li><a href="#contato">Contato</a></li>
+        </ul>
+    </nav>
+
+    <main>
+
+        <article id="artigo">
+            <h2>O que é HTML Semântico?</h2>
+            <p>
+                HTML semântico é quando usamos as tags corretas para cada parte do conteúdo,
+                o que facilita a leitura do código e a organização da página.
+            </p>
+        </article>
+
+        <section id="lista">
+            <h3>Vantagens do HTML Semântico</h3>
+            <ul>
+                <li>Organiza melhor o conteúdo</li>
+                <li>Facilita a leitura por pessoas e máquinas</li>
+                <li>Ajuda no SEO dos sites</li>
+            </ul>
+        </section>
+
+        <section id="midia">
+            <h3>Exemplo de Imagem, Áudio e Vídeo</h3>
+
+            <p>Imagem de exemplo:</p>
+           <img width="320" height="180" src="Arquivos/SITE_BaleiasJubarte-0-1140.jpg">
+
+            <p>Áudio de exemplo:</p>
+            <audio controls>
+                <source src="Arquivos/O Canto da Jubarte - REDEMAR Brasil (youtube).mp3" type="audio/mpeg">
+                Seu navegador não suporta áudio.
+            </audio>
+
+            <p>Vídeo de exemplo:</p>
+            <video width="300" controls>
+                <source src="Arquivos/O Canto da Jubarte - REDEMAR Brasil (480p, h264).mp4" type="video/mp4">
+                Seu navegador não suporta vídeo.
+            </video>
+        </section>
+
+    </main>
+
+    <footer id="contato">
+        <p>Feito por Everton Maia</p>
+    </footer>
+
+</body>
+</html>
